@@ -1,0 +1,21 @@
+# Dependencies
+# This folder is huge and can be recreated by running `npm install`
+node_modules
+
+# Environment Variables
+# NEVER commit your secret keys to GitHub!
+.env
+
+# Netlify
+# Local development folder created by `netlify dev`
+.netlify
+
+# Logs
+# Log files created by npm on error
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System Files
+.DS_Store
+Thumbs.db
